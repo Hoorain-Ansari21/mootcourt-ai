@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #152238;
+  --color-ink-soft: #3a4864;
+  --color-gold: #b58a3c;
+  --color-gold-soft: #f4ead6;
+  --color-parchment: #f8f5ee;
+  --color-maroon: #8a2c2c;
+  --color-maroon-soft: #f7e6e4;
+  --color-navy: #1f4e79;
+  --color-navy-soft: #e3edf7;
+  --font-serif: Georgia, "Times New Roman", Times, serif;
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-parchment);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-serif);
+}
+
+.cite-chip {
+  display: inline-block;
+  padding: 0 0.35rem;
+  margin: 0 0.05rem;
+  border-radius: 0.3rem;
+  background: var(--color-gold-soft);
+  color: #7a5a1f;
+  font-weight: 600;
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-rise {
+  animation: rise 0.35s ease-out both;
+}
