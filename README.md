@@ -4,7 +4,7 @@
 
 > DSTP Sindh · Agentic AI + RAG SaaS · Final Project
 >
-> 🔗 **Live app:** `https://YOUR-APP.vercel.app` · 🎥 **Demo video:** `LINK`
+> 🔗 **Live app:** `https://mootcourt-ai-for-law-students-gizwcwwf8.vercel.app/`
 
 ---
 
