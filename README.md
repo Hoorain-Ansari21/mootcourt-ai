@@ -5,7 +5,7 @@
 > DSTP Sindh · Agentic AI + RAG SaaS · Final Project
 >
 > 🔗 **Live app:** `mootcourt-ai-for-law-students.vercel.app`
-> 🔗 **Linkedin post:** `-`
+> 🔗 **Linkedin post:** `https://www.linkedin.com/posts/hoorain-ansari-017ab920a_legaltech-agenticai-rag-activity-7537588271594299393-o7nJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAADUzT9MBmcjxruS735g_DmQ_wetC3YpQEdI`
 
 ---
 
